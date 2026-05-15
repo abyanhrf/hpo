@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white min-h-screen flex items-center justify-center p-10">
+
+    <!-- Container -->
+    <div class="flex gap-8 w-full max-w-7xl">
+        
+        <!-- LEFT PROFILE -->
+        <div class="w-[300px] bg-white border border-gray-200 rounded-xl shadow-md overflow-hidden">
+        
+            <!-- Profile -->
+            <div class="flex flex-col items-center p-8 border-b border-gray-200">
+                    <!-- Image -->
+                    <div class="relative">
+                        <img src="img/zeta.webp" class="w-32 h-32 rounded-full object-cover">
+                    </div>
+
+                    <!-- Name -->
+                    <h1 class="text-3xl mt-5 font-light">
+                    Nama 
+                    </h1>
+
+                    <p class="text-gray-500 mt-2 text-lg">
+                    Executive Customer
+                    </p>
+                </div>
+
+            <!-- Button -->
+            <div class="p-6">
+                <button class="w-full bg-purple-600 text-white py-4 rounded-lg text-lg shadow-md transition duration-300">
+                PROFILE
+                </button>
+            </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="flex-1 bg-white border border-gray-200 rounded-xl shadow-md overflow-hidden">
+
+            <!-- Tabs -->
+            <div class="px-8 pt-4 flex items-center justify-center">
+                <p class="pb-4 border-b-2 border-purple-600 text-purple-600 text-lg">
+                    ACCOUNT
+                </p>
+            </div>
+
+            <!-- Form -->
+            <div class="p-8">
+                <div class="grid grid-cols-2 gap-8">
+            
+                    <!-- First Name -->
+                    <div>
+                    <label class="block text-xl font-semibold mb-3">
+                        First Name
+                    </label>
+
+                    <input type="text" placeholder="Vestia"
+                        class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+                    <!-- Last Name -->
+                    <div>
+                        <label class="block text-xl font-semibold mb-3">
+                            Last Name
+                        </label>
+
+                        <input type="text" placeholder="Zeta"
+                        class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+                    <!-- Gender -->
+                    <div>
+                        <label class="block text-xl font-semibold mb-3">
+                            Gender
+                        </label>
+
+                        <select class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            <option>Female</option>
+                            <option>Male</option>
+                        </select>
+                    </div>
+
+                    <!-- Phone -->
+                    <div>
+                        <label class="block text-xl font-semibold mb-3">
+                            Phone Number
+                        </label>
+
+                    <input
+                        type="text" placeholder="+62 812345678"
+                        class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block text-xl font-semibold mb-3">
+                            Email Address
+                        </label>
+
+                    <input type="email" placeholder="@gmail.com"
+                        class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+                    <!-- Password -->
+                    <div>
+                        <label class="block text-xl font-semibold mb-3">
+                            Password
+                        </label>
+
+                        <input type="password" placeholder="•••" 
+                        class="w-full border border-gray-300 rounded-lg px-5 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+                </div>
+
+                <!-- Button -->
+                <div class="flex justify-end mt-10">
+                    <button class="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-lg text-lg shadow-md transition duration-300">
+                        EDIT
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-200">
+    <div class="min-h-screen flex items-center justify-center px-10">
+        <div class="flex bg-gray-300 rounded-3xl overflow-hidden shadow-2xl">
+
+            <!-- kiri -->
+            <div class="px-10 bg-red-400 p-10">
+                <div class="mb-5">
+                    <p class="text-4xl text-blue-400">
+                        Register Account
+                    </p>
+                </div>
+
+                <div class="py-10">
+                    <h1 class="text-2xl font-bold">
+                        Create Account
+                    </h1>
+
+                    <p class="mt-4">
+                        Lorem ipsum sir doler sir amet
+                    </p>
+                </div>
+            </div>
+
+            <!-- kanan -->
+            <div class="bg-blue-300 py-10 px-8 w-100">
+                <div>
+                    <p class="text-2xl font-bold">
+                        Register
+                    </p>
+
+                    <p class="mt-2">
+                        Silahkan isi data dibawah dengan benar
+                    </p>
+                </div>
+
+                <!-- Form -->
+                <form class="mt-6">
+
+                    <!--nama-->
+                    <div>
+                        <p>Nama</p>
+                        <input 
+                            type="text" id="name" name="name" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-200"
+                            placeholder="Nama">
+                    </div>
+
+                    <!--domisili-->
+                    <div class="mt-4">
+                        <p>Domisili</p>
+                        <input type="text" id="domisili" name="domisili" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-200"
+                            placeholder="Domisili">
+                    </div>
+
+                    <!-- email -->
+                    <div class="mt-4">
+                        <p>Email</p>
+                        <input 
+                            type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-200"
+                            placeholder="nama@email.com">
+                    </div>
+
+                    <!-- password -->
+                    <div class="mt-4">
+                        <p>Password</p>
+                        <input type="password" id="password" name="password" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 transition duration-200"
+                            placeholder="password"></div>
+
+                    <!-- button -->
+                    <div class="mt-6">
+                        <button type="submit" class="w-full bg-amber-100 hover:bg-blue-400 py-3 rounded-2xl transition duration-300">
+                            Register
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
