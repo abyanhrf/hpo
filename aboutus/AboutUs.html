@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About US</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+<!-- text abu, Mengatur tinggi elemen setinggi layar monitor, padding (16px), padding/border tidak menambah lebar elemen, text san serif -->
+<body class="text-gray-800 min-h-screen p-4 box-border font-sans">
+    <!--Lebar max kotak, margin kiri/kanan, flexbox arah kolom (atas-bawah), memberi jarak konten (antara atas&bawah)-->
+    <div class="max-w-6xl mx-auto p-4 flex flex-col justify-between">
+        <!--flexbox (mid device kontennya ke samping), (mid Dvc text rata atas/kiri), memberi jarak 48px, jarak luar atas 32px-->
+        <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-12 mt-8">
+            <!--(mid device lebar kontennya menjadi 1/2)-->
+            <div class="md:w-1/2">
+                <!--font tebal, ukuran font 36px, (mid Dvc text rata kiri), menengahkan item-->
+                <h1 class="font-bold text-4xl text-center md:text-left mb-8 flex justify-center">About US</h1>
+                <!--memberi jarak bawah 24px, Mengatur spasi antar baris agar nyaman dibaca-->
+                <p class="mb-6 leading-relaxed"> 
+                    <b class="text-4xl">K</b>ami adalah perusahaan yang bergerak dibidang usaha perdagangan Mobil Sport.
+                    Perusahaan kami berdiri sejak 2021, <b>KING AL FARZANI</b> selaku CEO mendirikan perusahaan 
+                    ini karena melihat potensi pasar mobil yang berkembang pesat.
+                    Saat ini kami telah berhasil menjual lebih dari 100 unit mobil dalam satu tahun terakhir.
+                </p> 
+                <p class="leading-relaxed">
+                    Kedepannya kami akan menggembangkan bisnis ini menjadi lebih luas lagi dengan 
+                    menambahkan Motor Sport sebagai bisnis utama. Kita nantinya juga akan membuat event
+                    untuk para penggemar sebagai salah satu media promosi kami.
+                </p>
+            </div>
+            <!--(mid device itemnya (gambar) akan ke pojok kanan)-->
+            <div class="md:w-1/2 flex flex-col items-center md:items-end">
+                <!--Mengatur ukuran elemen (gambar)-->
+                <div class="w-full max-w-[400px]">
+                    <!--bagian yang lebih akan diabaikan, margin bawah 16px-->
+                    <div class="w-full h-[250px] flex items-center justify-center overflow-hidden bg-white mb-4">
+                        <!--memastikan gambar memenuhi kotak elemen (cover)-->
+                        <img src="./img/amikom.png" alt="lokasiamikom" class="object-cover w-full h-full">
+                    </div>
+                    <p>
+                        Kami Berlima merupakan Pendiri dari grup <b>"YNTKTS"</b>, berawal dari jokes 
+                        ingin membuat perusahaan yang anggotanya berisi satu sirkel. Tidak kami sangka ternyata 
+                        dapat terwujud dimasa sekarang.
+                    </p>
+                    <br>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-between items-end mb-8 w-full">
+            <div class="flex flex-col gap-2">
+                <span class="text-lg font-semibold">Motto Kami:</span>
+                <!--mengatur ukuran elemen, text menjadi ke tengah, text warna item, text bold, -->
+                <div class="w-[250px] md:w-[350px] h-[100px] flex items-center justify-center text-xl text-black font-bold px-4 text-center">
+                    "Kepuasan Anda adalah kebahagiaan bagi Kami"
+                </div>
+            </div>
+            <!--membuat lingkaran dengan ukuran yg ditentukan-->
+            <div class="rounded-full w-[120px] h-[120px] md:w-[150px] md:h-[150px] flex items-center justify-center bg-gray-500 overflow-hidden">
+                <img src="../home/img/ytnks.svg" alt="gambar-Logo" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

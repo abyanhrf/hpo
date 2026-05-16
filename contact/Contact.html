@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+<!---->
+<body class="text-gray-800 min-h-screen p-4 flex items-center justify-center font-sans">
+    <!---->
+    <div class="w-full max-w-4xl overflow-hidden shadow-lg">
+        <!---->
+        <div class="p-6 md:p-10">
+            <!---->
+            <h1 class="text-3xl font-bold text-center mb-8">Contact Us</h1>
+            <!---->
+            <form action="#" method="POST" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex flex-col">
+                        <label for="nama" class="text-lg font-semibold mb-2 ml-2">Nama Anda:</label>
+                        <input type="text" id="nama" name="nama" 
+                            class="border-4 border-black rounded-full p-3 px-6 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    </div>
+                    <div class="flex flex-col">
+                        <label for="email" class="text-lg font-semibold mb-2 ml-2">Email Anda:</label>
+                        <input type="email" id="email" name="email" 
+                            class="border-4 border-black rounded-full p-3 px-6 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    </div>
+                </div>
+                <br>
+                <div class="flex flex-col">
+                    <label for="pesan" class="text-lg font-semibold mb-2 ml-2">Isi</label>
+                    <textarea id="pesan" name="pesan" rows="5" 
+                        class="border-4 border-black rounded-[30px] p-5 bg-white focus:outline-none focus:ring-2 focus:ring-blue-400 resize-none"></textarea>
+                </div>
+                <div class="flex justify-center md:justify-start">
+                    <button type="submit" 
+                        class="bg-white text-black font-bold py-3 px-10 rounded-full border-4 border-black hover:bg-blue-400 hover:text-black transition-colors">
+                        KIRIM PESAN
+                    </button>
+                </div>
+            </form>
+        </div>
+        <div class="p-6 md:p-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-center"> 
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 rounded-full bg-white mb-3">
+                    <img src="./img/mails-logo.png" alt="GambarEmail">
+                </div>
+                <p class="text-sm font-bold">Email: <br> boboiboy@kuasa3.com</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 rounded-full bg-white mb-3">
+                    <img src="./img/WA-logo.png" alt="GambarWA">
+                </div>
+                <!-- <a href="" class="text-sm font-bold hover:">081234567890</a> -->
+                <p class="text-sm font-bold">No Tlp: <br> 081234567890</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="w-20 h-20 rounded-full bg-white mb-3">
+                    <img src="./img/maps-logo.png" alt="GambarMaps">
+                </div>
+                <p class="text-left w-full text-lg flex justify-center">
+                    <a href="https://www.google.com/maps/place/University+of+Amikom+Yogyakarta/@-7.7600549,110.4065607,17z/data=!3m1!4b1!4m6!3m5!1s0x2e7a599bd3bdc4ef:0x6f1714b0c4544586!8m2!3d-7.7600602!4d110.4091356!16s%2Fm%2F01115fjz?entry=ttu&g_ep=EgoyMDI2MDUxMi4wIKXMDSoASAFQAw%3D%3D" 
+                    class="hover:font-bold italic">Lokasi (Klik Google-Map)</a>
+                </p> 
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

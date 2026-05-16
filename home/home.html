@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Modern Navbar</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="img/LogoProfile.png" alt="logo">
+        </div>
+
+        <!-- MENU -->
+    <div class="nav-menu">
+    <div class="indicator"></div>
+    <a href="home.html" class="nav-link active">
+        Home
+    </a>
+    <a href="../product/index.html" class="nav-link">
+        Product
+    </a>
+    <a href="../contact/Contact.html" class="nav-link">
+        Contact
+    </a>
+    <a href="../aboutus/AboutUs.html" class="nav-link">
+        About us
+    </a>
+    </div>
+
+        <!-- ICON -->
+        <div class="nav-icons">
+            <a href="../login/login.html">
+                <img src="img/user2.png" alt="user">
+            </a>
+            <a href="../cart/cart.html">
+                <img src="img/shopping-bag.png" alt="cart">
+            </a>
+        </div>
+    </nav>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+        <div class="search-box">
+            <img src="img/search.png" alt="search">
+            <input
+            type="text"
+            placeholder="Cari produk...">
+        </div>
+    </section>
+    <div class="bg-gray-500">
+        </div>
+
+    <div class="mt-4 mb-4 flex justify-center px-4">
+        </div>
+
+    <div class="relative w-full max-w-7xl mx-auto">
+        
+        <div id="slider" class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar scroll-smooth">
+            
+            <div class="min-w-full snap-center relative">
+                <img src="img/mclaren.jpg" alt="Iklan 1" class="w-full h-[300px] md:h-[450px] object-cover">
+            </div>
+
+            <div class="min-w-full snap-center relative">
+                <img src="img/Mobil.jpeg" alt="Iklan 2" class="w-full h-[300px] md:h-[450px] object-cover">
+            </div>
+
+            <div class="min-w-full snap-center relative">
+                <img src="img/mclaren.jpg" alt="Iklan 3" class="w-full h-[300px] md:h-[450px] object-cover">
+            </div>
+            
+            <div class="min-w-full snap-center relative">
+                <img src="img/Mobil.jpeg" alt="Iklan 4" class="w-full h-[300px] md:h-[450px] object-cover">
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-4 bg-white/80 backdrop-blur-sm px-5 py-2 rounded-full shadow-lg">
+            <button id="prevBtn" class="text-gray-700 hover:text-black font-bold focus:outline-none">&lt;</button>
+            <span id="indicator" class="text-sm font-semibold text-gray-800">1 / 4</span>
+            <button id="nextBtn" class="text-gray-700 hover:text-black font-bold focus:outline-none">&gt;</button>
+            <div class="w-px h-4 bg-gray-400"></div>
+            <button id="pauseBtn" class="text-gray-700 hover:text-black font-bold text-xs focus:outline-none">||</button>
+        </div>
+    </div>
+
+
+    <!--daftar produk-->
+    <div class="max-w-7xl mx-auto px-4 mt-8 mb-12">
+
+      <h2 class="text-xl font-bold text-gray-800 mb-6">Koleksi</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-500 p-3 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <img src="img/Mobil.jpeg" alt="lambo">
+          <h3 class="text-2xl font-bold text-gray-900 mt-3">Lamborgini</h3>
+          <div text-right mt-2>
+            <span class="text-xl font-bold text-white">$1000000</span>
+          </div>
+        </div>
+
+        <div class="bg-gray-500 p-3 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <img src="img/mclaren.jpg" alt="lambo">
+          <h3 class="text-2xl font-bold text-gray-900 mt-3">Ferrari</h3>
+          <div text-right mt-2>
+            <span class="text-xl font-bold text-white">$1100000</span>
+          </div>
+        </div>
+
+        <div class="bg-gray-500 p-3 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <img src="img/Mobil.jpeg" alt="lambo">
+          <h3 class="text-2xl font-bold text-gray-900 mt-3">McLaren</h3>
+          <div text-right mt-2>
+            <span class="text-xl font-bold text-white">$1200000</span>
+          </div>
+        </div>
+
+        <div class="bg-gray-500 p-3 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <img src="img/mclaren.jpg" alt="lambo">
+          <h3 class="text-2xl font-bold text-gray-900 mt-3">Porsche</h3>
+          <div text-right mt-2>
+            <span class="text-xl font-bold text-white">$1300000</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+<!-- PRODUCT SECTION -->
+
+<section class="product-section">
+
+    <!-- TITLE -->
+    <h1 class="product-title">
+        ALL PRODUCT
+    </h1>
+
+    <!-- PRODUCT GRID -->
+    <div class="product-grid">
+
+        <!-- CARD 1 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Ferari
+                </h2>
+
+                <p class="product-price">
+                    RP. 10.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Lamborghini
+                </h2>
+
+                <p class="product-price">
+                    RP. 20.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    BMW
+                </h2>
+
+                <p class="product-price">
+                    RP. 15.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Porsche
+                </h2>
+
+                <p class="product-price">
+                    RP. 30.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Tesla
+                </h2>
+
+                <p class="product-price">
+                    RP. 25.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Audi
+                </h2>
+
+                <p class="product-price">
+                    RP. 18.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Nissan GTR
+                </h2>
+
+                <p class="product-price">
+                    RP. 22.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    McLaren
+                </h2>
+
+                <p class="product-price">
+                    RP. 40.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Supra
+                </h2>
+
+                <p class="product-price">
+                    RP. 17.000
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 10 -->
+        <div class="product-card">
+
+            <div class="product-image-box">
+                <img
+                src="img/Mobil.jpeg"
+                alt="Ferari"
+                class="product-image">
+            </div>
+
+            <div class="product-content">
+
+                <h2 class="product-name">
+                    Mustang
+                </h2>
+
+                <p class="product-price">
+                    RP. 28.000
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <h1 class="text-white text-3xl font-bold text-center">
+      Sesuaikan dengan mobilnya
+    </h1>
+
+  </section>
+  <!-- CONTENT -->
+  <section class="max-w-6xl mx-auto py-10 px-6">
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+         <!-- LEFT -->
+      <div class="lg:col-span-2">
+
+        <!-- MAIN IMAGE -->
+        <div class="bg-white p-4">
+
+            <img 
+            id="mainImage"
+            src="img/Mobil.jpeg" alt="Image1"
+            class="thumbnail class="w-full h-[450px] object-cover">
+            
+          <!-- THUMBNAIL -->
+          <div class="flex gap-3 mt-4">
+
+            <img
+              src="img/Mobil.jpeg" alt="Image1"
+              class="thumbnail w-28 h-20 object-cover cursor-pointer"
+            >
+            <img
+              src="img/Mobil.jpeg" alt="Image2"
+              class="thumbnail w-28 h-20 object-cover cursor-pointer"
+            >
+            <img
+              src="img/Mobil.jpeg" alt="Image3"
+              class="thumbnail w-28 h-20 object-cover cursor-pointer"
+            >
+            <img
+              src="img/Mobil.jpeg" alt="Image4"
+              class="thumbnail w-28 h-20 object-cover cursor-pointer"
+            >
+            <img
+              src="img/lamborghini.jpg" alt="Image5"
+              class="thumbnail w-28 h-20 object-cover cursor-pointer"
+            >
+        </div>    
+    </div>
+
+    <!-- DESCRIPTION -->
+        <div class="bg-white mt-6 p-6">
+
+          <h2 class="text-2xl font-bold mb-4">
+            Mercedes-Benz GLC 300 4MATIC AMG Line
+          </h2>
+
+          <ul class="space-y-2 text-gray-700">
+
+            <li>• Tahun 2023</li>
+            <li>• Kilometer 15.000 KM</li>
+            <li>• Automatic Transmission</li>
+            <li>• Warna Hitam</li>
+            <li>• Mesin 2000cc Turbo</li>
+            <li>• Full Original</li>
+            <li>• Pajak Panjang</li>
+            <li>• Interior Premium</li>
+            <li>• Sunroof</li>
+          </ul>
+        </div>
+        <div>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris dui est, auctor non facilisis eget, venenatis et dui.<br> 
+                Suspendisse placerat efficitur risus, in scelerisque felis venenatis vel. Nulla maximus dapibus bibendum. Fusce sollicitudin ligula enim, id fermentum lectus tincidunt et.<br>
+                Mauris sed nulla sit amet dui ullamcorper tempor at et orci. Cras pretium vestibulum posuere. Nam consequat sapien in eros vestibulum, sit amet mattis odio molestie.<br> 
+                Quisque tincidunt, tellus nec pharetra commodo, urna odio finibus est, commodo mattis dolor sem eu neque. Nam luctus nulla et ante pretium, non vestibulum nulla malesuada.<br>
+                Integer condimentum enim ligula, id lobortis libero congue et. Cras commodo sapien eu orci aliquam viverra. Donec nec luctus nunc, id dapibus erat.
+
+            </p>
+        </div>
+      </div>
+            <!-- RIGHT -->
+      <div>
+
+        <!-- PRICE -->
+        <div class="bg-white p-6">
+
+          <h2 class="text-3xl font-bold text-purple-700">
+            Rp1.250.000.000
+          </h2>
+
+          <p class="text-gray-500 mt-2">
+            Harga dapat berubah sewaktu-waktu
+          </p>
+
+          <div class="flex gap-3 mt-6">
+
+            <button class="border border-black px-6 py-2 font-semibold hover:bg-black hover:text-white transition">
+              Kredit
+            </button>
+
+            <button class="bg-purple-700 text-white px-6 py-2 font-semibold hover:bg-purple-800 transition">
+              Tunai
+            </button>
+
+          </div>
+
+        </div>
+        <!-- SPESIFIKASI -->
+        <div class="bg-white mt-6 p-6">
+
+          <div class="grid grid-cols-2 gap-5">
+
+            <div>
+              <p class="text-gray-400 text-sm">Bahan Bakar</p>
+              <h3 class="font-bold">ya Bensin</h3>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-sm">Transmisi</p>
+              <h3 class="font-bold">Automatic</h3>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-sm">Tahun</p>
+              <h3 class="font-bold">2023 mungkin</h3>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-sm">Kapasitas</p>
+              <h3 class="font-bold">entahlah (2000)cc</h3>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-sm">Warna</p>
+              <h3 class="font-bold">kuning</h3>
+            </div>
+
+            <div>
+              <p class="text-gray-400 text-sm">Kilometer</p>
+              <h3 class="font-bold">15.000 KM</h3>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- BUTTON -->
+        <div class="bg-white mt-6 p-6">
+
+          <button class="w-full bg-purple-700 text-white py-3 font-bold hover:bg-purple-800 transition">
+            PESAN SEKARANG
+          </button>
+
+        </div>
+    </div>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
